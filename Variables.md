@@ -1,11 +1,11 @@
 **ОПИСАНИЕ ПЕРЕМЕННЫХ**
 
-* const float ballRadius// Радиус шара
-* const float epsilon // 
-* const float holeRadius = ballRadius + epsilon // Радиус лузы
-* const float legRadius // Радиус ножки
+const float ballRadius// Радиус шара  
+const float epsilon //  
+const float holeRadius = ballRadius + epsilon // Радиус лузы
+const float legRadius // Радиус ножки
 
-* const float tableHeight = 3 * ballRadius // Высота поля
+const float tableHeight = 3 * ballRadius // Высота поля
 * const float legHeight // Высота ножки
 * const float edgeHeight // Высота бортика
 * const float genHeight = tableHeight + legHeight + edgeHeight // Общая высота стола
